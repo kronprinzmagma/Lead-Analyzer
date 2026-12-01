@@ -6,7 +6,7 @@
 name = "lead-analyzer"
 version = "0.1.0"
 description = "Bewertet eine Kundenliste nach Website-Bedarf und Zahlungskräftigkeit (je 1-5)."
-requires-python = ">=3.10"
+requires-python = ">=3.11.5"
 dependencies = [
     "openpyxl>=3.1.5",        # Excel-I/O (kein pandas: erhält Spaltentypen unverändert, AC2)
     "requests>=2.34.2",       # HTTP-Abruf der Kunden-Websites
